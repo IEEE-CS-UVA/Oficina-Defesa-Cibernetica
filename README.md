@@ -42,9 +42,11 @@ Os encontros estão previstos para ocorrer em **3 sábados consecutivos**, sempr
 ## 📂 Arquitetura do Repositório
 
 ```text
-oficina-defesa-cibernetica-uva/
+oficina-defesa-cibernetica/
 ├── README.md                  # Visão geral e cronograma estimado (Campus Tijuca)
 ├── CONTRIBUTING.md            # Guia simples de contribuição
 ├── docs/                      # Planejamento do evento, formulários Pré/Pós e checklist
 ├── apresentacoes/             # Slides interativos em HTML
-└── material-oficina/          # Roteiros dos 3 sábados e pacotes offline do Mini-CTF
+├── material-oficina/          # Roteiros dos 3 sábados e pacotes offline do Mini-CTF
+└── candidatura-oca/           # Documentação, evidências ODS 4 e inscrição OCA (até 31/01)
+```
