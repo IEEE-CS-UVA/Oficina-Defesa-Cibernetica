@@ -43,13 +43,8 @@ Os encontros estão previstos para ocorrer em **3 sábados consecutivos**, sempr
 
 ```text
 oficina-defesa-cibernetica-uva/
-├── README.md                                  # Visão geral, cronograma estimado (Campus Tijuca) e guia rápido
-├── CONTRIBUTING.md                            # Regras de participação e submissão de write-ups
-├── organizacao-evento/                        # Checklists, divisão da equipe, reservas e plano de contingência
-├── apresentacoes/                             # Slides interativos em HTML e recursos visuais
-├── dia-1-carreiras-homelab/                   # Panorama SOC (N1–N3), roteiro de Home Lab e GitHub
-├── dia-2-fundamentos/                         # Glossário de defesa cibernética e quizzes gamificados
-├── dia-3-mini-ctf/                            # Dinâmica em "ilhas", desafios offline e modelo de write-up
-├── automacao-e-metricas/                      # Formulários Pré/Pós (escala 1–5), KPIs e fluxos automáticos
-├── candidatura-oca/                           # Documentação, evidências ODS 4 e checklist do projeto
-└── writeups-participantes/                    # Portfólio colaborativo com resoluções dos alunos
+├── README.md                  # Visão geral e cronograma estimado (Campus Tijuca)
+├── CONTRIBUTING.md            # Guia simples de contribuição
+├── docs/                      # Planejamento do evento, formulários Pré/Pós e checklist
+├── apresentacoes/             # Slides interativos em HTML
+└── material-oficina/          # Roteiros dos 3 sábados e pacotes offline do Mini-CTF
